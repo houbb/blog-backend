@@ -25,7 +25,7 @@ jobs:
       - name: 设置 Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 20
           cache: npm
 
       - name: 安装依赖
@@ -34,11 +34,12 @@ jobs:
           npm ci
 
       - name: 构建文档
-        env:
-          NODE_OPTIONS: --max-old-space-size=4096
-        run: |-
-          npm run docs:build
-          > src/.vuepress/dist/.nojekyll
+        run: bash build.sh
+        # env:
+        #   NODE_OPTIONS: --max-old-space-size=4096
+        # run: |-
+        #   npm run docs:build
+        #   > src/.vuepress/dist/.nojekyll
 
       - name: 部署文档
         uses: JamesIves/github-pages-deploy-action@v4
