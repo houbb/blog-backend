@@ -2,7 +2,7 @@
 
 title: AOP aopalliance 白皮书
 date: 2020-05-29
-categories: [AOP]
+categories: [Spring]
 tags: [aop, white-paper, sh]
 published: true
 ---
