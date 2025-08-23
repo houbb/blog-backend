@@ -2,7 +2,7 @@
 
 title: spring aop-01-spring aop 中的 @within @annotation 详细介绍和使用
 date: 2023-08-27
-categories: [AOP]
+categories: [Spring]
 tags: [aop, spring, aspect, sh]
 published: true
 ---

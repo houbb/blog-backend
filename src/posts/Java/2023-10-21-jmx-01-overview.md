@@ -87,9 +87,9 @@ JMX Agent可以带有**任意多个** Adapter，因此可以使用多种不同�
 
 ## 设计架构
 
-![2017-11-18-java-jmx-struct.png]({{ site.utl }}/static/app/img/java/jmx/2017-11-18-java-jmx-struct.png)
+JMX分为三层，分别负责处理不同的事务。
 
-JMX分为三层，分别负责处理不同的事务。它们分别是：
+它们分别是：
 
 - Instrumentation
 

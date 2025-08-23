@@ -7,7 +7,6 @@ tags: [dobbo, rpc, java, sh]
 published: true
 ---
 
-
 # 回顾
 
 大家好，我是老马。
@@ -831,11 +830,7 @@ houbinbindeMacBook-Pro:dubbo-admin houbinbin$ pwd
 houbinbindeMacBook-Pro:dubbo-admin houbinbin$ mvn package -Dmaven.skip.test=true
 ```
 
-- [dubbo-admin.war]({{site.url}}/static/download/zookeeper/ROOT.war)
-
 Download ```dubbo-admin-2.5.4-SNAPSHOT.war``` into tomcat/webapps, and rename to ```ROOT.war```
-
-<label class="label label-danger">ERROR</label>
 
 [dubbo 2.5.4 在JDK8下启动错误](https://my.oschina.net/ihanfeng/blog/525274)
 
