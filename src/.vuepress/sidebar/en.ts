@@ -15,6 +15,7 @@ export const enSidebar = sidebar({
       icon: "book",
       prefix: "posts/",
       children: "structure",
+      link: "", // 空链接，不影响页面访问
     },
     "intro",
     {
