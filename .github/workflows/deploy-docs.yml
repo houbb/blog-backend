@@ -34,12 +34,12 @@ jobs:
           npm ci
 
       - name: 构建文档
-        run: bash build.sh
-        # env:
-        #   NODE_OPTIONS: --max-old-space-size=4096
-        # run: |-
-        #   npm run docs:build
-        #   > src/.vuepress/dist/.nojekyll
+        # run: bash build.sh
+        env:
+          NODE_OPTIONS: --max-old-space-size=16096
+        run: |-
+          npm run docs:build
+          > src/.vuepress/dist/.nojekyll
 
       - name: 部署文档
         uses: JamesIves/github-pages-deploy-action@v4
